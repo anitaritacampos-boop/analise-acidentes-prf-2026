@@ -25,9 +25,10 @@
 
 ## Arquivos
 
-- `analise_acidentes_prf.ipynb`: notebook com a análise completa;
-- `dados/Dados Abertos de Acidentes da PRF_Acidentes 2026 (Agrupados por ocorrência).xlsx`: base original, sem alterações;
-- `README.md`: apresentação do projeto, perguntas e conclusões.
+- analise_acidentes_prf.ipynb: notebook com a análise completa;
+- dados/Dados Abertos de Acidentes da PRF_Acidentes 2026 (Agrupados por ocorrência).xlsx: base original, sem alterações;
+- requirements.txt: lista das bibliotecas necessárias para executar o notebook;
+- README.md: apresentação do projeto, perguntas e principais conclusões.
 
 ## Como visualizar
 
